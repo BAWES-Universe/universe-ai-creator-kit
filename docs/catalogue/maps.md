@@ -326,7 +326,7 @@ Bounded fountain, booth, roof and movement repair experiments on frozen06.
 - Preserved artifacts: Campus 06 reconstructed repairs source checkpoint.zip.
 - Limits / rejected direction: Not recovered revision07; no publication or overall art acceptance.
 - Next: Keep the repair evidence when revisiting the 06 family.
-- Recovery: source linked
+- Recovery: Source retained in the owner’s private archive; no public source link.
 - Provenance: Project-authored; original/generated and third-party components retain separate provenance. No new license is granted by this catalogue; check source-specific rights before redistribution.
 
 ## magical-campus-07-missing
@@ -346,7 +346,7 @@ Restore rich connected campus materials, eight work positions, meeting gallery, 
 - Keep: Rich source recovered; local native property/audio and route studies recorded.
 - Limits / rejected direction: 16px-grid experiment with movement/body compatibility and chair/foreground issues; no live release. Native32 Campus09 supersedes it.
 - Next: Use the original rich art as a reference; retain unresolved 16px findings.
-- Recovery: source linked
+- Recovery: Source retained in the owner’s private archive; no public source link.
 - Provenance: Project-authored; original/generated and third-party components retain separate provenance. No new license is granted by this catalogue; check source-specific rights before redistribution.
 
 ## magical-campus-09-native32
@@ -379,7 +379,7 @@ Door, fixed foreground, exterior and native animation repair candidate with a su
 - Keep: Other corrections retained for a new candidate.
 - Limits / rejected direction: Publication stopped before branch, PR or Pages changes; this is not live. Source delta requires the Campus09 source archive.
 - Next: Review the separate 24-seat restoration before a new publication decision.
-- Recovery: source linked
+- Recovery: Source retained in the owner’s private archive; no public source link.
 - Provenance: Project-authored; original/generated and third-party components retain separate provenance. No new license is granted by this catalogue; check source-specific rights before redistribution.
 
 ## magical-campus-10-twentyfour-seat

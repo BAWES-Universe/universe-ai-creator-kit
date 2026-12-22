@@ -2285,7 +2285,7 @@
         "visual_acceptance": "not inferred"
       },
       "recovery": {
-        "status": "source linked",
+        "status": "Source retained in the owner’s private archive; no public source link.",
         "missing_originals": []
       }
     },
@@ -2384,7 +2384,7 @@
         "visual_acceptance": "not inferred"
       },
       "recovery": {
-        "status": "source linked",
+        "status": "Source retained in the owner’s private archive; no public source link.",
         "missing_originals": []
       }
     },
@@ -2630,7 +2630,7 @@
         "visual_acceptance": "not inferred"
       },
       "recovery": {
-        "status": "source linked",
+        "status": "Source retained in the owner’s private archive; no public source link.",
         "missing_originals": []
       }
     },
